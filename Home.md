@@ -1,3 +1,8 @@
-Welcome to the CapraFunctionLibrary wiki!
+CapraFunctionLibraryのwikiへようこそ！
 
-日本語はこちら=>[ホーム](https://github.com/capra314cabra/CapraFunctionLibrary/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
+このライブラリは私、capra314cabraがC#プログラミングをしていて、  
+　「頑張って実装したのに消してしまうのは惜しいなぁ」  
+　「こんな機能があったらいいなぁ」  
+と思ったコードの切れ端を集めて作られました。  
+
+中にはとてつもないくらい使えないコードがあるかもしれませんがそこはご了承ください。
