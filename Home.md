@@ -13,6 +13,13 @@ By using this library, you can do class passing by value etc. in C#.
 This library depends on `System.Drawing`.
 
 ## Usage
+This library has a lot of functions.  
+I will introduce some of its functions.  
+### Passing classes by value in C#
+```C#
+
+```
+[Click here for details]()
 
 ## Install
 1. Go to https://github.com/capra314cabra/CapraFunctionLibrary/releases
