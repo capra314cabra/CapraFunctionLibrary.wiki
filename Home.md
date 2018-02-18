@@ -8,7 +8,7 @@ By using this library, you can do class passing by value etc. in C#.
 ## Description
 
 ## Demo
-''' C#
+``` C#
 // Use namespace 'Cpr314Lib'
 using Cpr314Lib;
 using Cpr314Lib.ConsoleApp;
@@ -29,7 +29,7 @@ public class Test
       var copy = CprSystem.PassByValueInClass(m);
    }
 }
-'''
+```
 
 ## Requirement
 This library depends on `System.Drawing`.
