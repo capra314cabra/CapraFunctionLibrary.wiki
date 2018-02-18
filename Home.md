@@ -1,6 +1,6 @@
 CapraFunctionLibraryのwikiへようこそ！
 
-[Go to English Home]
+[Go to English Home](https://github.com/capra314cabra/CapraFunctionLibrary/wiki/English-Home)
 
 ## はじめに
 
