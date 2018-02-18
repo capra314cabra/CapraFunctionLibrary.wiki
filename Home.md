@@ -10,6 +10,7 @@ By using this library, you can do class passing by value etc. in C#.
 ## Demo
 
 ## Requirement
+This library depends on `System.Drawing`.
 
 ## Usage
 
