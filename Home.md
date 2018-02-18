@@ -8,6 +8,28 @@ By using this library, you can do class passing by value etc. in C#.
 ## Description
 
 ## Demo
+''' C#
+// Use namespace 'Cpr314Lib'
+using Cpr314Lib;
+using Cpr314Lib.ConsoleApp;
+
+using System;
+
+public class Test
+{
+   public static void Main(string[] args)
+   {
+      Action a = () => (HeavyWork());
+
+      // You can use CprConsole.Wait () to display console animation during processing.
+      CprConsole.Wait(a);
+
+　　　 MyClass m = new MyClass();
+      // You can use CprSystem.PassByValueInClass() to create deep copy. 
+      var copy = CprSystem.PassByValueInClass(m);
+   }
+}
+'''
 
 ## Requirement
 This library depends on `System.Drawing`.
