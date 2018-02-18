@@ -17,7 +17,8 @@ This library has a lot of functions.
 I will introduce some of its functions.  
 ### Passing classes by value in C#
 ```C#
-
+// DeepCopy
+var copy = CapraSystem.PassByValueInClass(MyClass t);
 ```
 [Click here for details]()
 
