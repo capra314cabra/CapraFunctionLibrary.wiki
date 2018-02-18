@@ -20,6 +20,7 @@ I will introduce some of its functions.
 // DeepCopy
 var copy = CapraSystem.PassByValueInClass(MyClass t);
 ```
+It is possible with one function.
 [Click here for details]()
 
 ## Install
