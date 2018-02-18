@@ -11,7 +11,6 @@ List of functions of this library
 * `class CprSystem` Passing by value of class, fusion of conditional branch and exception etc.
 * `struct CprPoint` Express the coordinates.
 * `class CprConsole` Clear console, wait animation on console etc.
-* `delegate T CmdFunc<T>(string[] str);` Express command with delegate.
 There are various other functions as well.
 
 ## Demo
