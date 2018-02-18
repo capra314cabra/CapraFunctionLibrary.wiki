@@ -15,7 +15,7 @@ using Cpr314Lib.ConsoleApp;
 
 using System;
 
-public class Test
+public class Example
 {
    public static void Main(string[] args)
    {
@@ -25,6 +25,7 @@ public class Test
       CprConsole.Wait(a);
 
 　　　 MyClass m = new MyClass();
+
       // You can use CprSystem.PassByValueInClass() to create deep copy. 
       var copy = CprSystem.PassByValueInClass(m);
    }
