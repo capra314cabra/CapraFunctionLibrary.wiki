@@ -1,5 +1,7 @@
 CapraFunctionLibraryのwikiへようこそ！
 
+[Go to English Home]
+
 ## はじめに
 
 このライブラリは私、capra314cabraがC#を書いていて、  
