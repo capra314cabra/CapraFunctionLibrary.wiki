@@ -13,7 +13,8 @@ This library
 ## Usage
 
 ## Install
-
+1. Go to https://github.com/capra314cabra/CapraFunctionLibrary/releases
+2. You can download the latest version.
 
 ## Contribution
 1. Fork it
