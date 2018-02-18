@@ -10,7 +10,7 @@ By using this library, you can do class passing by value etc. in C#.
 List of functions of this library
 * `class CprSystem` Passing by value of class, fusion of conditional branch and exception etc.
 * `struct CprPoint` Express the coordinates.
-* `class CprConsole` Clear console, wait animation on console etc.
+* `class CprConsole` Clear console, wait animation on console etc.  
 There are various other functions as well.
 
 ## Demo
