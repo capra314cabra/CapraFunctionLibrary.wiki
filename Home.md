@@ -14,6 +14,7 @@ This library depends on `System.Drawing`.
 
 ## Usage
 This library has a lot of functions.  
+[Click here for details]()
 I will introduce some of its functions.  
 ### Passing classes by value in C#
 ```C#
@@ -21,7 +22,6 @@ I will introduce some of its functions.
 var copy = CapraSystem.PassByValueInClass(MyClass t);
 ```
 It is possible with one function.
-[Click here for details]()
 
 ## Install
 1. Go to https://github.com/capra314cabra/CapraFunctionLibrary/releases
