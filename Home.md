@@ -1,6 +1,6 @@
 Welcome to CapraFunctionLibrary wiki !
 
-[日本語のホームへ](https://github.com/capra314cabra/CapraFunctionLibrary/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
+[Go to Home For Japanese](https://github.com/capra314cabra/CapraFunctionLibrary/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
 
 This library  is a collection of useful functions.
 By using this library, you can do class passing by value etc. in C#.
